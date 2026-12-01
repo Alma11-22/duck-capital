@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+COST,mixed,-0.02,1079.73,False,Serious company news | Usually helped by AI trade unwind / chip selloff; only -2% so far,Costco (COST) Hit With $9 Million Lawsuit Over Return Policy Impact
+KO,good,-0.011,95.94,False,Usually helped by AI trade unwind / chip selloff; only -1% so far,
+JNJ,good,0.002,270.96,False,Usually helped by AI trade unwind / chip selloff; only +0% so far,
+BRK.B,good,0.007,574.12,False,Usually helped by AI trade unwind / chip selloff; only +1% so far,
+WMT,good,0.016,130.03,False,Usually helped by AI trade unwind / chip selloff; only +2% so far | Usually helped by Crypto crash; only +2% so far,
+DUK,good,0.008,130.88,False,Usually helped by AI trade unwind / chip selloff; only +1% so far,
+SO,good,0.014,94.4,False,Usually helped by AI trade unwind / chip selloff; only +1% so far,
+GLD,good,0.029,332.15,False,Usually helped by AI trade unwind / chip selloff; only +3% so far | Usually helped by Crypto crash; only +3% so far,
+AMD,bad,0.008,427.78,False,Usually hurt by AI trade unwind / chip selloff; only +1% so far,
+PG,good,0.021,172.96,False,Usually helped by AI trade unwind / chip selloff; only +2% so far,
