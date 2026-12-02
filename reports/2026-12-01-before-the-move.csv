@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+AAPL,bad,0.006,351.19,True,Serious company news,Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets
+COST,mixed,-0.019,1077.06,False,Serious company news | Usually helped by AI trade unwind / chip selloff; only -2% so far,Costco (COST) Hit With $9 Million Lawsuit Over Return Policy Impact
+AMD,mixed,0.023,463.7,False,Usually hurt by AI trade unwind / chip selloff; only +2% so far | Usually helped by AI breakthrough; only +2% so far,
+WMT,good,-0.017,127.35,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+KO,good,-0.02,93.98,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+JNJ,good,-0.016,265.81,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+BRK.B,good,0.002,573.72,False,Usually helped by AI trade unwind / chip selloff; only +0% so far,
+DUK,good,0.007,130.44,False,Usually helped by AI trade unwind / chip selloff; only +1% so far,
+SO,good,0.01,94.08,False,Usually helped by AI trade unwind / chip selloff; only +1% so far,
+GLD,good,-0.007,330.62,False,Usually helped by AI trade unwind / chip selloff; only -1% so far | Usually helped by Crypto crash; only -1% so far,
