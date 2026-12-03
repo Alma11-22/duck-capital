@@ -1,0 +1,8 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+NOC,good,0.027,565.61,False,Usually helped by War / geopolitical conflict; only +3% so far,
+COST,bad,-0.001,1090.29,False,Serious company news,Costco (COST) Hit With $9 Million Lawsuit Over Return Policy Impact
+MAR,bad,0.026,427.16,False,Usually hurt by War / geopolitical conflict; only +3% so far,
+UAL,bad,-0.008,106.99,False,Usually hurt by War / geopolitical conflict; only -1% so far,
+DAL,bad,-0.021,82.71,False,Usually hurt by War / geopolitical conflict; only -2% so far,
+CCL,bad,0.028,29.2,False,Usually hurt by War / geopolitical conflict; only +3% so far,
+NFLX,bad,0.023,60.2,False,Serious company news,What Would A Short Seller Say About Netflix Stock?
