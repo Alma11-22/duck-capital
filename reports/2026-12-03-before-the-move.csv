@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+V,mixed,0.014,430.33,False,Serious company news | Usually helped by Crypto crash; only +1% so far,Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth? | Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?
+CVX,good,0.007,212.33,False,Usually helped by War / geopolitical conflict; only +1% so far | Usually helped by Oil / energy shock; only +1% so far,
+OXY,good,0.019,55.0,False,Usually helped by War / geopolitical conflict; only +2% so far | Usually helped by Oil / energy shock; only +2% so far,
+XOM,good,0.021,161.37,False,Usually helped by War / geopolitical conflict; only +2% so far | Usually helped by Oil / energy shock; only +2% so far,
+CF,good,0.023,120.24,False,Usually helped by War / geopolitical conflict; only +2% so far,
+DAL,bad,0.013,84.0,False,Usually hurt by War / geopolitical conflict; only +1% so far | Usually hurt by Oil / energy shock; only +1% so far,
+COP,good,0.018,137.51,False,Usually helped by Oil / energy shock; only +2% so far,
+FRO,good,-0.016,46.9,False,Usually helped by Oil / energy shock; only -2% so far,
+HAL,good,-0.001,31.57,False,Usually helped by Oil / energy shock; only -0% so far,
+NFLX,bad,0.006,59.78,False,Serious company news,What Would A Short Seller Say About Netflix Stock?
