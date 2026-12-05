@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+V,mixed,0.003,430.97,False,Serious company news | Usually helped by Crypto crash; only +0% so far,Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services | Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?
+MRK,bad,0.023,144.56,False,SEC red-flag filing,2026-12-04: Executive / director departure (8-K 5.02)
+DIS,bad,0.022,130.03,False,SEC red-flag filing,2026-12-03: Executive / director departure (8-K 5.02)
+CME,good,0.02,319.43,False,Usually helped by Crypto crash; only +2% so far,
+ICE,good,-0.011,176.49,False,Usually helped by Crypto crash; only -1% so far,
+MA,good,0.002,668.06,False,Usually helped by Crypto crash; only +0% so far,
+NDAQ,good,0.019,111.24,False,Usually helped by Crypto crash; only +2% so far,
+KO,good,-0.017,95.72,False,Usually helped by Crypto crash; only -2% so far,
+JPM,good,-0.016,317.85,False,Usually helped by Crypto crash; only -2% so far,
+GS,good,0.008,819.5,False,Usually helped by Crypto crash; only +1% so far,
