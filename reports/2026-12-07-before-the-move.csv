@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+AAPL,bad,-0.013,349.46,True,Serious company news,Apple maneuvers in wallet lawsuit
+JPM,bad,-0.023,314.78,False,SEC red-flag filing,2026-12-07: Executive / director departure (8-K 5.02)
+SNOW,bad,-0.03,282.53,False,SEC red-flag filing,2026-12-02: Executive / director departure (8-K 5.02)
+MRK,bad,0.006,143.05,False,SEC red-flag filing,2026-12-04: Executive / director departure (8-K 5.02)
+CME,good,0.01,320.22,False,Usually helped by Crypto crash; only +1% so far,
+ICE,good,-0.001,178.01,False,Usually helped by Crypto crash; only -0% so far,
+V,good,0.011,433.56,False,Usually helped by Crypto crash; only +1% so far,
+AMD,good,0.002,428.69,False,Usually helped by AI breakthrough; only +0% so far,
+MA,good,0.016,674.55,False,Usually helped by Crypto crash; only +2% so far,
+CEG,good,0.015,243.23,False,Usually helped by AI breakthrough; only +1% so far,
