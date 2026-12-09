@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+META,bad,0.02,660.62,True,Serious company news,Meta's California teen lawsuit leaves one costly rule standing | 2026-12-08: Executive / director departure (8-K 5.02)
+DIS,bad,0.016,133.07,False,SEC red-flag filing,2026-12-03: Executive / director departure (8-K 5.02)
+SNOW,bad,-0.005,298.28,False,SEC red-flag filing,2026-12-02: Executive / director departure (8-K 5.02)
+MRK,bad,0.019,143.85,False,SEC red-flag filing,2026-12-04: Executive / director departure (8-K 5.02)
+APP,bad,0.013,433.38,False,Serious company news,AppLovin shares volatile after Culper Research short report
+CME,good,0.012,322.59,False,Usually helped by Crypto crash; only +1% so far,
+ICE,good,0.013,181.1,False,Usually helped by Crypto crash; only +1% so far,
+V,good,0.029,437.47,False,Usually helped by Crypto crash; only +3% so far,
+MA,good,0.024,677.43,False,Usually helped by Crypto crash; only +2% so far,
+SCHW,good,0.007,94.17,False,Usually helped by Crypto crash; only +1% so far,
