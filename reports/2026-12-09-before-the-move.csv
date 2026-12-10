@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+META,bad,0.008,651.17,True,Serious company news,Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp | 2026-12-08: Executive / director departure (8-K 5.02)
+MRK,bad,-0.006,141.91,False,SEC red-flag filing,2026-12-04: Executive / director departure (8-K 5.02)
+DIS,bad,0.014,133.17,False,SEC red-flag filing,2026-12-03: Executive / director departure (8-K 5.02)
+CME,good,-0.001,323.36,False,Usually helped by Crypto crash; only -0% so far,
+ICE,good,0.024,184.09,False,Usually helped by Crypto crash; only +2% so far,
+V,good,0.015,439.72,False,Usually helped by Crypto crash; only +2% so far,
+MA,good,0.007,676.7,False,Usually helped by Crypto crash; only +1% so far,
+NDAQ,good,0.028,115.96,False,Usually helped by Crypto crash; only +3% so far,
+SCHW,good,0.011,93.41,False,Usually helped by Crypto crash; only +1% so far,
+COIN,bad,-0.007,107.39,False,Usually hurt by Crypto crash; only -1% so far,
