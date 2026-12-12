@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+PLTR,bad,0.011,179.83,False,Serious company news,"‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’ | Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US"
+WMT,mixed,-0.02,124.17,False,Serious company news | Usually helped by AI trade unwind / chip selloff; only -2% so far,Bank of America Warns That Walmart and Costco May Not Be the Safe Havens Investors Think They Are
+GLD,good,-0.018,340.79,False,Usually helped by AI trade unwind / chip selloff; only -2% so far | Usually helped by Crypto crash; only -2% so far,
+KO,good,-0.016,94.18,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+V,good,-0.004,429.4,False,Usually helped by Crypto crash; only -0% so far,
+PG,good,-0.016,173.06,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+MCD,good,-0.003,283.78,False,Usually helped by AI trade unwind / chip selloff; only -0% so far,
+RSG,good,-0.022,245.81,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+ICE,good,0.02,180.04,False,Usually helped by Crypto crash; only +2% so far,
+CME,good,-0.015,314.63,False,Usually helped by Crypto crash; only -2% so far,
