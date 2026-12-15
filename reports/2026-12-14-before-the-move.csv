@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+META,bad,0.013,659.14,True,Serious company news,"Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says | Meta Stocks Move Lower After Global Instagram, Facebook and WhatsApp Outage | 2026-12-08: Executive / director departure (8-K 5.02)"
+WMT,mixed,-0.025,122.6,False,Serious company news | Usually helped by AI trade unwind / chip selloff; only -2% so far | Usually helped by Crypto crash; only -2% so far,Walmart sued for allegedly keeping $3B in tariff refunds from customers | Market Chatter: Walmart's Myntra Faces $535 Million Indian Penalty for Alleged Breach of E-Commerce Rules
+FTNT,good,-0.0,168.37,False,Usually helped by Major cyberattack / outage; only -0% so far,
+PLTR,bad,-0.009,175.89,False,Serious company news,"‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’"
+BRK.B,good,-0.026,561.38,False,Usually helped by AI trade unwind / chip selloff; only -3% so far,
+ICE,good,-0.003,177.43,False,Usually helped by Crypto crash; only -0% so far,
+CME,good,-0.016,315.01,False,Usually helped by Crypto crash; only -2% so far,
+PG,good,-0.023,172.72,False,Usually helped by AI trade unwind / chip selloff; only -2% so far,
+VRT,bad,-0.024,170.58,False,Usually hurt by AI trade unwind / chip selloff; only -2% so far,
+ANET,bad,-0.01,189.23,False,Usually hurt by AI trade unwind / chip selloff; only -1% so far,
