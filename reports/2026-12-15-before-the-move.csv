@@ -1,0 +1,9 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+AMD,good,-0.008,415.79,False,Usually helped by AI breakthrough; only -1% so far,
+CEG,good,0.009,242.28,False,Usually helped by AI breakthrough; only +1% so far,
+ANET,good,-0.016,190.48,False,Usually helped by AI breakthrough; only -2% so far,
+EQIX,good,0.027,1020.18,False,Usually helped by AI breakthrough; only +3% so far,
+DLR,good,-0.011,164.79,False,Usually helped by AI breakthrough; only -1% so far,
+VST,good,-0.012,129.42,False,Usually helped by AI breakthrough; only -1% so far,
+CME,good,-0.03,313.01,False,Usually helped by Crypto crash; only -3% so far,
+GLD,good,-0.016,339.13,False,Usually helped by Crypto crash; only -2% so far,
