@@ -1,0 +1,9 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+PANW,bad,-0.001,455.27,False,Serious company news,Palo Alto Networks Stocks Rise 3.43% as Breach Headlines Lift Cybersecurity Shares | 2026-12-10: Executive / director departure (8-K 5.02)
+CSCO,bad,-0.003,120.15,False,Serious company news,"Half of all AI companies could fail in the next 5 years, former Cisco CEO warns"
+TSM,good,-0.024,333.4,False,Usually helped by AI breakthrough; only -2% so far,
+VRT,good,-0.021,181.13,False,Usually helped by AI breakthrough; only -2% so far,
+EQIX,good,0.019,1034.4,False,Usually helped by AI breakthrough; only +2% so far,
+DLR,good,-0.016,167.77,False,Usually helped by AI breakthrough; only -2% so far,
+ASML,good,0.015,1329.46,False,Usually helped by AI breakthrough; only +2% so far,
+GS,good,-0.029,792.94,False,Usually helped by Crypto crash; only -3% so far,
