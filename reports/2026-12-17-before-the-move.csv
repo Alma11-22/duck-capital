@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+MSFT,good,-0.005,439.2,True,Usually helped by AI breakthrough; only -1% so far,
+BAC,bad,0.017,46.11,False,Serious company news,What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?
+JNJ,bad,-0.017,252.92,False,SEC red-flag filing,2026-12-14: Executive / director departure (8-K 5.02)
+KO,bad,-0.025,92.79,False,SEC red-flag filing,2026-12-14: Executive / director departure (8-K 5.02)
+VST,good,0.029,135.5,False,Usually helped by AI breakthrough; only +3% so far,
+V,good,-0.016,423.64,False,Usually helped by Crypto crash; only -2% so far,
+TEAM,bad,0.003,128.94,False,Usually hurt by AI breakthrough; only +0% so far,
+ADBE,bad,-0.008,202.45,False,Usually hurt by AI breakthrough; only -1% so far,
+NEM,good,-0.026,104.71,False,Usually helped by Crypto crash; only -3% so far,
+AEM,good,-0.028,167.6,False,Usually helped by Crypto crash; only -3% so far,
