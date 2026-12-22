@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+EPAM,bad,0.024,156.07,False,Usually hurt by AI breakthrough; only +2% so far,
+CNXC,bad,0.022,28.65,False,Usually hurt by AI breakthrough; only +2% so far,
+ADBE,bad,-0.011,202.61,False,Usually hurt by AI breakthrough; only -1% so far,
+AEM,good,0.01,168.13,False,Usually helped by Bank scare / credit crisis; only +1% so far | Usually helped by Crypto crash; only +1% so far,
+V,good,0.009,432.7,False,Usually helped by Bank scare / credit crisis; only +1% so far | Usually helped by Crypto crash; only +1% so far,
+GOLD,good,-0.015,37.67,False,Usually helped by Bank scare / credit crisis; only -1% so far,
+GLD,good,-0.012,331.29,False,Usually helped by Crypto crash; only -1% so far,
+CME,good,-0.004,313.81,False,Usually helped by Crypto crash; only -0% so far,
+ICE,good,0.0,177.5,False,Usually helped by Crypto crash; only +0% so far,
+KEY,bad,0.022,17.98,False,Usually hurt by Bank scare / credit crisis; only +2% so far,
