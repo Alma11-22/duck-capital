@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+AEM,good,0.003,167.39,False,Usually helped by Bank scare / credit crisis; only +0% so far | Usually helped by Crypto crash; only +0% so far,
+VLTO,good,0.02,115.93,False,Usually helped by AI breakthrough; only +2% so far,
+CAMT,good,-0.03,80.415,False,Usually helped by AI breakthrough; only -3% so far,
+GOLD,good,-0.002,37.5,False,Usually helped by Bank scare / credit crisis; only -0% so far,
+GLD,good,-0.028,329.68,False,Usually helped by Crypto crash; only -3% so far,
+CME,good,0.014,317.25,False,Usually helped by Crypto crash; only +1% so far,
+ICE,good,0.019,178.85,False,Usually helped by Crypto crash; only +2% so far,
+HUBS,bad,-0.026,158.67,False,Usually hurt by AI breakthrough; only -3% so far,
+ACN,bad,-0.018,223.75,False,Usually hurt by AI breakthrough; only -2% so far,
+IT,bad,0.019,172.25,False,Usually hurt by AI breakthrough; only +2% so far,
