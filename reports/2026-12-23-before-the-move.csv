@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+KLAC,bad,-0.002,140.57,False,SEC red-flag filing,2026-12-18: Executive / director departure (8-K 5.02)
+GOLD,good,0.006,37.92,False,Usually helped by Bank scare / credit crisis; only +1% so far | Usually helped by Crypto crash; only +1% so far,
+EQIX,good,0.027,1061.93,False,Usually helped by AI breakthrough; only +3% so far,
+GLD,good,-0.011,331.31,False,Usually helped by Crypto crash; only -1% so far,
+IT,bad,-0.008,171.26,False,Usually hurt by AI breakthrough; only -1% so far,
+TEAM,bad,0.024,125.33,False,Usually hurt by AI breakthrough; only +2% so far,
+CRM,bad,-0.019,153.8,False,Usually hurt by AI breakthrough; only -2% so far,
+ADBE,bad,0.019,205.06,False,Usually hurt by AI breakthrough; only +2% so far,
+ACN,bad,0.014,223.89,False,Usually hurt by AI breakthrough; only +1% so far,
+WPM,good,0.026,135.53,False,Usually helped by Crypto crash; only +3% so far,
