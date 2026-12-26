@@ -1,11 +1,11 @@
 ticker,direction,move_5d,close,watchlist,what_happened,headlines
 NVDA,good,0.029,141.83,True,Usually helped by AI breakthrough; only +3% so far,
 TSM,good,-0.025,348.11,False,Usually helped by AI breakthrough; only -3% so far,
-ORCL,bad,0.0,120.04,False,Serious company news,"TrendForce Cuts AI Server Growth Forecast, Warns of Risks to Oracle"
 AEM,good,0.023,171.45,False,Usually helped by Bank scare / credit crisis; only +2% so far,
 GOLD,good,0.023,38.5,False,Usually helped by Bank scare / credit crisis; only +2% so far,
 VRT,good,-0.025,185.55,False,Usually helped by AI breakthrough; only -3% so far,
 EQIX,good,0.022,1072.96,False,Usually helped by AI breakthrough; only +2% so far,
 DLR,good,0.015,174.65,False,Usually helped by AI breakthrough; only +1% so far,
+KEY,bad,0.021,18.17,False,Usually hurt by Bank scare / credit crisis; only +2% so far,
+FLG,bad,0.001,9.48,False,Usually hurt by Bank scare / credit crisis; only +0% so far,
 ZION,bad,0.023,56.46,False,Usually hurt by Bank scare / credit crisis; only +2% so far,
-WAL,bad,0.026,63.94,False,Usually hurt by Bank scare / credit crisis; only +3% so far,
