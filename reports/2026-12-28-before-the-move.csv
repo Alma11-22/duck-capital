@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+TSLA,bad,-0.019,385.83,True,Serious company news,Tesla faces possible US recall as door probe reaches five models | US dramatically expands Tesla door handle investigation to include all 5 models
+GOOGL,bad,0.027,290.16,True,SEC red-flag filing,2026-12-29: Cybersecurity incident (8-K 1.05)
+MSFT,good,0.026,463.73,True,Usually helped by AI breakthrough; only +3% so far,
+NVDA,good,0.004,141.85,True,Usually helped by AI breakthrough; only +0% so far,
+CRWD,mixed,0.016,259.28,False,SEC red-flag filing | Usually helped by War / geopolitical conflict; only +2% so far,2026-12-23: Executive / director departure (8-K 5.02)
+GOOG,bad,0.026,285.76,False,SEC red-flag filing,2026-12-29: Cybersecurity incident (8-K 1.05)
+ANT,bad,-0.006,154.16,False,Serious company news,"Anthropic Removes Claude Fraud Prevention Test After Privacy Concerns | Ross Gerber Says AI Needs Someone With an ‘Ethical Base’ — ‘It’s Not Elon Musk,’ Warns Against Relying Solely on Anthropic's Dario Amodei"
+NEM,good,0.018,107.98,False,Usually helped by War / geopolitical conflict; only +2% so far | Usually helped by Bank scare / credit crisis; only +2% so far,
+AEM,good,0.016,169.89,False,Usually helped by War / geopolitical conflict; only +2% so far | Usually helped by Bank scare / credit crisis; only +2% so far,
+COST,bad,0.012,1053.08,False,Serious company news,Costco and Nordstrom supplier files for Chapter 11 bankruptcy
