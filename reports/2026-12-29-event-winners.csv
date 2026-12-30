@@ -1,0 +1,34 @@
+event,ticker,kind,score,move_5d,psychology,psych_label,close,reasons
+Major cyberattack / outage,OKTA,second_order,75,0.081,31,Mostly fundamentals,242.5,"Second-order beneficiary (less obvious, often less crowded) | Up 8%: market starting to agree | Revenue growing | The numbers back the move"
+Major cyberattack / outage,CRWD,direct,70,0.027,43,Mixed,263.13,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Major cyberattack / outage,ZS,direct,70,0.026,43,Mixed,293.71,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Major cyberattack / outage,FTNT,direct,55,0.066,33,Mostly fundamentals,208.01,"Benefits directly from this kind of event | Already up 49% this month: late, likely priced in | Revenue growing | The numbers back the move"
+Major cyberattack / outage,PANW,direct,50,0.029,50,Mixed,507.71,"Benefits directly from this kind of event | Already up 38% this month: late, likely priced in | Revenue growing"
+Major cyberattack / outage,S,direct,50,0.074,41,Mixed,36.58,"Benefits directly from this kind of event | Already up 45% this month: late, likely priced in | Revenue growing"
+Major cyberattack / outage,NET,second_order,40,-0.001,53,Mixed,397.54,"Second-order beneficiary (less obvious, often less crowded) | Already up 34% this month: late, likely priced in | Revenue growing | High debt"
+Bank scare / credit crisis,NEM,direct,70,-0.003,62,Mixed,106.37,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Bank scare / credit crisis,AEM,direct,70,-0.009,56,Mixed,166.67,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Bank scare / credit crisis,V,second_order,70,0.033,46,Mixed,446.89,"Second-order beneficiary (less obvious, often less crowded) | Up 3%: market starting to agree | Revenue growing"
+Bank scare / credit crisis,JPM,direct,65,0.017,47,Mixed,311.19,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing | High debt
+Bank scare / credit crisis,GOLD,second_order,65,-0.026,54,Mixed,36.7,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Bank scare / credit crisis,MA,second_order,65,0.037,46,Mixed,683.18,"Second-order beneficiary (less obvious, often less crowded) | Up 4%: market starting to agree | Revenue growing | High debt"
+Bank scare / credit crisis,COIN,second_order,60,-0.004,44,Mixed,96.4,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early"
+AI breakthrough,NVDA,direct,70,-0.009,63,Mixed,140.11,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,MSFT,direct,70,0.007,37,Mixed,461.84,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,AVGO,direct,70,-0.005,56,Mixed,397.98,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,CEG,second_order,65,-0.007,59,Mixed,278.82,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,EQIX,second_order,65,0.016,47,Mixed,1072.01,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,DLR,second_order,65,-0.005,44,Mixed,171.59,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,AMD,direct,60,-0.055,66,Mixed,476.95,Benefits directly from this kind of event | Down -6%: market not buying it yet | Revenue growing
+AI breakthrough,TSM,direct,60,-0.043,65,Mixed,342.59,Benefits directly from this kind of event | Down -4%: market not buying it yet | Revenue growing
+AI breakthrough,VST,second_order,60,-0.014,50,Mixed,146.81,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing | High debt"
+AI breakthrough,VRT,second_order,55,-0.06,67,Mixed,183.45,"Second-order beneficiary (less obvious, often less crowded) | Down -6%: market not buying it yet | Revenue growing"
+AI breakthrough,MU,second_order,55,-0.11,71,Mostly psychology,712.35,"Second-order beneficiary (less obvious, often less crowded) | Down -11%: market not buying it yet | Revenue growing"
+AI breakthrough,ANET,second_order,45,0.009,37,Mixed,232.72,"Second-order beneficiary (less obvious, often less crowded) | Already up 33% this month: late, likely priced in | Revenue growing"
+Crypto crash,NEM,direct,70,-0.003,62,Mixed,106.37,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Crypto crash,AEM,direct,70,-0.009,56,Mixed,166.67,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Crypto crash,CME,second_order,70,0.031,46,Mixed,323.66,"Second-order beneficiary (less obvious, often less crowded) | Up 3%: market starting to agree | Revenue growing"
+Crypto crash,V,second_order,70,0.033,46,Mixed,446.89,"Second-order beneficiary (less obvious, often less crowded) | Up 3%: market starting to agree | Revenue growing"
+Crypto crash,GLD,direct,65,-0.021,50,Not enough data,324.24,Benefits directly from this kind of event | Hasn't moved yet: early
+Crypto crash,ICE,second_order,65,0.027,39,Mixed,182.3,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,MA,second_order,65,0.037,46,Mixed,683.18,"Second-order beneficiary (less obvious, often less crowded) | Up 4%: market starting to agree | Revenue growing | High debt"
