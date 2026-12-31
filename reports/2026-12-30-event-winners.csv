@@ -1,0 +1,27 @@
+event,ticker,kind,score,move_5d,psychology,psych_label,close,reasons
+Bank scare / credit crisis,NEM,direct,70,-0.016,63,Mixed,104.77,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Bank scare / credit crisis,AEM,direct,70,-0.021,57,Mixed,163.84,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Bank scare / credit crisis,JPM,direct,65,0.002,47,Mixed,308.22,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing | High debt
+Bank scare / credit crisis,V,second_order,65,0.01,47,Mixed,443.11,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Bank scare / credit crisis,MA,second_order,60,0.01,47,Mixed,676.52,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing | High debt"
+Bank scare / credit crisis,GOLD,second_order,55,-0.08,55,Mixed,34.51,"Second-order beneficiary (less obvious, often less crowded) | Down -8%: market not buying it yet | Revenue growing"
+Bank scare / credit crisis,COIN,second_order,50,-0.039,42,Mixed,93.3,"Second-order beneficiary (less obvious, often less crowded) | Down -4%: market not buying it yet"
+AI breakthrough,NVDA,direct,70,0.013,37,Mixed,136.67,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,MSFT,direct,70,0.007,37,Mixed,462.17,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,AVGO,direct,70,0.012,44,Mixed,393.69,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,AMD,direct,70,-0.005,62,Mixed,473.05,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,TSM,direct,70,-0.016,63,Mixed,341.38,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,ANET,second_order,70,0.031,36,Mixed,233.24,"Second-order beneficiary (less obvious, often less crowded) | Up 3%: market starting to agree | Revenue growing"
+AI breakthrough,VRT,second_order,65,-0.006,62,Mixed,180.58,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,EQIX,second_order,65,0.01,47,Mixed,1064.84,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,DLR,second_order,65,-0.007,44,Mixed,169.92,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,CEG,second_order,55,-0.032,61,Mixed,270.99,"Second-order beneficiary (less obvious, often less crowded) | Down -3%: market not buying it yet | Revenue growing"
+AI breakthrough,MU,second_order,55,-0.098,70,Mostly psychology,698.22,"Second-order beneficiary (less obvious, often less crowded) | Down -10%: market not buying it yet | Revenue growing"
+AI breakthrough,VST,second_order,50,-0.039,50,Mixed,142.48,"Second-order beneficiary (less obvious, often less crowded) | Down -4%: market not buying it yet | Revenue growing | High debt"
+Crypto crash,NEM,direct,70,-0.016,63,Mixed,104.77,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Crypto crash,AEM,direct,70,-0.021,57,Mixed,163.84,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Crypto crash,GLD,direct,65,-0.023,50,Not enough data,322.23,Benefits directly from this kind of event | Hasn't moved yet: early
+Crypto crash,CME,second_order,65,0.022,47,Mixed,324.22,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,ICE,second_order,65,0.012,40,Mixed,180.95,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,V,second_order,65,0.01,47,Mixed,443.11,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,MA,second_order,60,0.01,47,Mixed,676.52,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing | High debt"

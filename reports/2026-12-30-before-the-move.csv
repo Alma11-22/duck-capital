@@ -1,0 +1,11 @@
+ticker,direction,move_5d,close,watchlist,what_happened,headlines
+GOOGL,bad,-0.027,282.05,True,Serious company news,Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After. | Market Chatter: Anthropic Targeted in Hacking Attack Similar to Google | 2026-12-29: Cybersecurity incident (8-K 1.05)
+TSLA,bad,-0.012,387.54,True,Serious company news,What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders
+NVDA,good,0.013,136.67,True,Usually helped by AI breakthrough; only +1% so far,
+MSFT,good,0.007,462.17,True,Usually helped by AI breakthrough; only +1% so far,
+GOOG,bad,-0.027,278.39,False,Serious company news,Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After. | Market Chatter: Anthropic Targeted in Hacking Attack Similar to Google | 2026-12-29: Cybersecurity incident (8-K 1.05)
+JPM,mixed,0.002,308.22,False,Serious company news | Usually helped by Bank scare / credit crisis; only +0% so far,JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees
+CRWV,bad,0.03,53.82,False,Serious company news,CRWV Stock Alert: Why Steve Eisman Warns That CoreWeave Could Go Bankrupt
+COST,bad,0.006,1053.83,False,Serious company news,Costco to Pay $15M in Class Action Labor Settlement
+NEM,good,-0.016,104.77,False,Usually helped by Bank scare / credit crisis; only -2% so far | Usually helped by Crypto crash; only -2% so far,
+AEM,good,-0.021,163.84,False,Usually helped by Bank scare / credit crisis; only -2% so far | Usually helped by Crypto crash; only -2% so far,
