@@ -1,0 +1,30 @@
+event,ticker,kind,score,move_5d,psychology,psych_label,close,reasons
+Tariffs / trade war,NUE,direct,70,-0.0,53,Mixed,273.97,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Tariffs / trade war,STLD,direct,70,-0.001,53,Mixed,222.26,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Tariffs / trade war,CLF,direct,70,-0.021,47,Mixed,13.21,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Tariffs / trade war,WMT,direct,70,-0.001,53,Mixed,123.21,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Tariffs / trade war,COST,direct,70,0.005,44,Mixed,1051.37,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Tariffs / trade war,TJX,second_order,65,-0.004,59,Mixed,138.42,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Tariffs / trade war,ROST,second_order,65,-0.003,59,Mixed,195.49,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Tariffs / trade war,BURL,second_order,65,-0.027,57,Mixed,215.35,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Tariffs / trade war,DG,second_order,65,0.001,38,Mixed,140.8,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Tariffs / trade war,ROK,second_order,55,-0.03,61,Mixed,390.72,"Second-order beneficiary (less obvious, often less crowded) | Down -3%: market not buying it yet | Revenue growing"
+AI breakthrough,MSFT,direct,70,-0.006,63,Mixed,457.31,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+AI breakthrough,ANET,second_order,65,-0.016,63,Mixed,228.02,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,EQIX,second_order,65,-0.012,53,Mixed,1049.22,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+AI breakthrough,NVDA,direct,60,-0.042,65,Mixed,134.85,Benefits directly from this kind of event | Down -4%: market not buying it yet | Revenue growing
+AI breakthrough,AVGO,direct,60,-0.032,57,Mixed,386.85,Benefits directly from this kind of event | Down -3%: market not buying it yet | Revenue growing
+AI breakthrough,AMD,direct,60,-0.044,65,Mixed,466.37,Benefits directly from this kind of event | Down -4%: market not buying it yet | Revenue growing
+AI breakthrough,TSM,direct,60,-0.031,64,Mixed,339.09,Benefits directly from this kind of event | Down -3%: market not buying it yet | Revenue growing
+AI breakthrough,VRT,second_order,55,-0.058,67,Mixed,176.13,"Second-order beneficiary (less obvious, often less crowded) | Down -6%: market not buying it yet | Revenue growing"
+AI breakthrough,CEG,second_order,55,-0.051,62,Mixed,267.2,"Second-order beneficiary (less obvious, often less crowded) | Down -5%: market not buying it yet | Revenue growing"
+AI breakthrough,MU,second_order,55,-0.118,71,Mostly psychology,680.03,"Second-order beneficiary (less obvious, often less crowded) | Down -12%: market not buying it yet | Revenue growing"
+AI breakthrough,DLR,second_order,55,-0.036,43,Mixed,167.53,"Second-order beneficiary (less obvious, often less crowded) | Down -4%: market not buying it yet | Revenue growing"
+AI breakthrough,VST,second_order,50,-0.062,50,Mixed,138.68,"Second-order beneficiary (less obvious, often less crowded) | Down -6%: market not buying it yet | Revenue growing | High debt"
+Crypto crash,NEM,direct,70,-0.017,63,Mixed,105.95,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Crypto crash,AEM,direct,70,-0.026,57,Mixed,165.78,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
+Crypto crash,GLD,direct,65,-0.013,50,Not enough data,326.88,Benefits directly from this kind of event | Hasn't moved yet: early
+Crypto crash,CME,second_order,65,0.013,47,Mixed,323.8,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,ICE,second_order,65,-0.003,59,Mixed,179.72,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,V,second_order,65,-0.015,53,Mixed,434.24,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing"
+Crypto crash,MA,second_order,60,-0.015,53,Mixed,663.6,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Revenue growing | High debt"
