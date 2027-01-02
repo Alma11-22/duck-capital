@@ -3,9 +3,9 @@ GOOGL,bad,-0.028,281.25,True,SEC red-flag filing,2026-12-29: Cybersecurity incid
 AMZN,bad,-0.012,270.02,True,Usually hurt by Tariffs / trade war; only -1% so far,
 AAPL,bad,-0.015,337.33,True,Usually hurt by Tariffs / trade war; only -1% so far,
 MSFT,good,-0.006,457.31,True,Usually helped by AI breakthrough; only -1% so far,
-COST,mixed,0.005,1051.37,False,Serious company news | Usually helped by Tariffs / trade war; only +0% so far,Costco to Pay $15M in Class Action Labor Settlement
 GOOG,bad,-0.027,277.68,False,SEC red-flag filing,2026-12-29: Cybersecurity incident (8-K 1.05)
-NUE,good,-0.0,273.97,False,Usually helped by Tariffs / trade war; only -0% so far,
-STLD,good,-0.001,222.26,False,Usually helped by Tariffs / trade war; only -0% so far,
-CLF,good,-0.021,13.21,False,Usually helped by Tariffs / trade war; only -2% so far,
-WMT,good,-0.001,123.21,False,Usually helped by Tariffs / trade war; only -0% so far,
+COST,mixed,0.005,1051.37,False,Serious company news | Usually helped by Tariffs / trade war; only +0% so far,Costco to Pay $15M in Class Action Labor Settlement
+NEM,good,-0.017,105.95,False,Usually helped by War / geopolitical conflict; only -2% so far | Usually helped by Crypto crash; only -2% so far,
+AEM,good,-0.026,165.78,False,Usually helped by War / geopolitical conflict; only -3% so far | Usually helped by Crypto crash; only -3% so far,
+NOC,good,0.013,586.22,False,Usually helped by War / geopolitical conflict; only +1% so far,
+RTX,good,-0.008,207.66,False,Usually helped by War / geopolitical conflict; only -1% so far,

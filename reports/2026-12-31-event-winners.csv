@@ -1,4 +1,20 @@
 event,ticker,kind,score,move_5d,psychology,psych_label,close,reasons
+War / geopolitical conflict,CVX,direct,90,0.035,35,Mostly fundamentals,215.87,"Benefits directly from this kind of event | Up 4%: market starting to agree | Market confirms the event (losers down, winners up) | Revenue growing | The numbers back the move"
+War / geopolitical conflict,NOC,direct,80,0.013,43,Mixed,586.22,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,RTX,direct,80,-0.008,63,Mixed,207.66,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,GD,direct,80,0.004,41,Mixed,380.81,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,LHX,direct,80,-0.003,62,Mixed,273.5,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,XOM,direct,80,0.029,39,Mixed,163.73,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,OXY,direct,80,0.023,36,Mixed,53.13,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,PANW,second_order,80,0.035,50,Mixed,514.17,"Second-order beneficiary (less obvious, often less crowded) | Up 4%: market starting to agree | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,CRWD,second_order,80,0.049,42,Mixed,269.57,"Second-order beneficiary (less obvious, often less crowded) | Up 5%: market starting to agree | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,LMT,direct,75,0.013,47,Mixed,628.87,"Benefits directly from this kind of event | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing | High debt"
+War / geopolitical conflict,CF,second_order,75,0.004,44,Mixed,110.03,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,NTR,second_order,75,-0.013,53,Mixed,65.9,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,NEM,second_order,75,-0.017,63,Mixed,105.95,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,AEM,second_order,75,-0.026,57,Mixed,165.78,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing"
+War / geopolitical conflict,LNG,second_order,70,0.007,53,Mixed,311.78,"Second-order beneficiary (less obvious, often less crowded) | Hasn't moved yet: early | Market confirms the event (losers down, winners up) | Revenue growing | High debt"
+War / geopolitical conflict,MOS,second_order,65,-0.041,46,Mixed,21.59,"Second-order beneficiary (less obvious, often less crowded) | Down -4%: market not buying it yet | Market confirms the event (losers down, winners up) | Revenue growing"
 Tariffs / trade war,NUE,direct,70,-0.0,53,Mixed,273.97,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
 Tariffs / trade war,STLD,direct,70,-0.001,53,Mixed,222.26,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
 Tariffs / trade war,CLF,direct,70,-0.021,47,Mixed,13.21,Benefits directly from this kind of event | Hasn't moved yet: early | Revenue growing
